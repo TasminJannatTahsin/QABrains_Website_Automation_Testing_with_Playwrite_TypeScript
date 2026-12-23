@@ -98,7 +98,7 @@ This project follows the **Page Object Model (POM)** design pattern.
 **Step 1: Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/QABrains_Ecommerce_Playwright_Automation.git
+git clone [https://github.com/TasminJannatTahsin/QABrains_Website_Automation_Testing_with_Playwrite_TypeScript.git]
 ```
 
 **Step 2: Navigate to the project directory**
@@ -174,6 +174,7 @@ It can be used to execute Playwright tests automatically through GitHub Actions.
 
 ## 👩‍💻 Author
 **Tasmin Jannat Tahsin**
+
 **Aspiring SQA Engineer**
 
 ## 🔗 Connect With Me
